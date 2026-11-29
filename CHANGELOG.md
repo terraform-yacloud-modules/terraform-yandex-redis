@@ -1,3 +1,7 @@
+## v3.3.0 - 2026-11-29
+### Features
+- 01149de feat: add backup retention and extended user ACL settings ([#86](https://github.com/terraform-yacloud-modules/terraform-yandex-redis/pull/86))
+
 ## v3.2.0 - 2026-11-15
 ### Miscellaneous
 - 83310ee ci: запуск semver-джобы только при пуше в main ([#85](https://github.com/terraform-yacloud-modules/terraform-yandex-redis/pull/85))
